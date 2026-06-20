@@ -44,5 +44,5 @@ Artificial Intelligence & Machine Learning
 
 ## Connect
 
-- LinkedIn: YOUR_LINKEDIN_URL_HERE
+- LinkedIn: www.linkedin.com/in/harshiya-hashim
 - GitHub: https://github.com/harshiyeahh
